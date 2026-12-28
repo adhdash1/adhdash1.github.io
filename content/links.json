@@ -1,0 +1,12 @@
+{
+  "showMissing": false,
+  "links": [
+    { "icon": "instagram", "ar": "انستقرام", "en": "Instagram", "url": "https://www.instagram.com/adhdash1" },
+    { "icon": "youtube", "ar": "يوتيوب", "en": "YouTube", "url": "https://www.youtube.com/@AdhdAsh1?sub_confirmation=1" },
+    { "icon": "tiktok", "ar": "تيك توك", "en": "TikTok", "url": "https://www.tiktok.com/@adhdash1" },
+    { "icon": "twitch", "ar": "تويتش", "en": "Twitch", "url": "https://www.twitch.tv/adhdash1" },
+    { "icon": "donate", "ar": "دونيشن", "en": "Donate", "url": "https://tip.dokan.sa/adhdash" },
+    { "icon": "discord", "ar": "دسكورد", "en": "Discord", "url": "https://discord.gg/6Bauwb7R9E" },
+    { "icon": "mail", "ar": "الإيميل", "en": "Email", "url": "mailto:Adhdash11@gmail.com" }
+  ]
+}
