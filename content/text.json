@@ -1,0 +1,320 @@
+{
+  "ar": {
+    "name": "أش",
+    "docTitle": "أش",
+    "enterSound": "ادخل مع الموسيقى",
+    "enterMute": "ادخل بدون صوت",
+    "nav": {
+      "home": "الرئيسية",
+      "links": "روابطي",
+      "about": "عني",
+      "gallery": "الرسمات",
+      "credits": "الشكر",
+      "partners": "الشراكات"
+    },
+    "otherLang": "English",
+    "musicOn": "شغل الموسيقى",
+    "musicOff": "وقف الموسيقى",
+    "intro": "صانعة محتوى ألعاب، وأحب عالم مارفل، وتائهة في عالم الهيرو شوترز.",
+    "introMore": "اعرفوني أكثر",
+    "missing": "ننتظر الرابط",
+    "copy": "انسخ",
+    "copied": "انتسخ",
+    "about": {
+      "title": "عني",
+      "body": [
+        "أنا أش، صانعة محتوى ألعاب. بديت Marvel Rivals كذا أجربها، والحين ما أقدر أطلع منها.",
+        "وأحب مارفل نفسها، عالمها وقصصها.",
+        "أحب أضحك الناس، وإذا ضحكوا ضحكت معهم."
+      ],
+      "facts": [
+        [
+          "العمر",
+          "سر (بس بالغة)"
+        ],
+        [
+          "الطول",
+          "157.5 سم"
+        ],
+        [
+          "الميلاد",
+          "13 نوفمبر"
+        ],
+        [
+          "اللغات",
+          "عربي وإنجليزي"
+        ],
+        [
+          "أول ظهور",
+          "يوليو 2025"
+        ],
+        [
+          "اسم الجمهور",
+          "Ashlings"
+        ],
+        [
+          "الهاشتاق",
+          "#adhdash1"
+        ]
+      ],
+      "likesTitle": "أحب",
+      "likes": [
+        "ألعاب الهيرو شوتر",
+        "أسوي بطولات",
+        "القطط",
+        "أتعرف على ناس جدد"
+      ],
+      "dislikesTitle": "ما أحب",
+      "dislikes": [
+        "أجلس لحالي"
+      ],
+      "funTitle": "أشياء عني",
+      "fun": [
+        "فيه ناس يسموني Marvelous Rivalrous Addictus Maximus.",
+        "عندي سلسلة «اسأل محترف»، أسأل فيها لاعبين Marvel Rivals كيف يلعبون شخصياتهم.",
+        "أتكلم بصراحة عن الـ ADHD، عشان اللي عنده نفس الشي يحس إنه مو لحاله."
+      ],
+      "quotes": [
+        "هلا، أنا أش، وما لمست العشب من يوم عرفت Marvel Rivals.",
+        "هلا، أنا أش، وصار لي صفر يوم ما لعبت Marvel Rivals.",
+        "هلا، أنا أش، وأقدر أترك Marvel Rivals متى ما بغيت. بس ما أبغى."
+      ],
+      "quoteNext": "وحدة ثانية",
+      "catName": "سينمون",
+      "catText": "معي وين ما رحت. يمشي بين رجولي وأنا ألعب، ولا يدري عن الفوضى اللي يسويها."
+    },
+    "lore": {
+      "title": "القصة",
+      "bag": "أش بكيس الورق",
+      "cards": [
+        {
+          "title": "كيس الورق",
+          "text": [
+            "في القرية كان الأطفال يركضون ورا قطع القرميد اللي تطيح من السطوح، والكل يضحك على صوت قيثارة عازف القرية.",
+            "وفي بيت ستايره مسكرة كانت أش تسمعهم لحالها، وبيدها كيس ورق راسمة عليه ابتسامة. كانت تبغى تصير مثلهم."
+          ]
+        },
+        {
+          "title": "القيثارة",
+          "text": [
+            "مرت السنين ووصل القتال للطريق. سكتوا العازفين، وتسكرت البيوت على الأطفال.",
+            "طلعت أش والكيس على راسها، وسينمون عند رجولها يرن جرسه. ما كانت تعرف تعزف، وكانت يدينها ترجف، بس ما رضت أحد يعيش اللي عاشته. وبعد شوي انفتح شباك، وبعده ثاني."
+          ]
+        },
+        {
+          "title": "بدون الكيس",
+          "text": [
+            "طلعت لها بنت لها أذون حصان بيضا وقالت: «بصراحة، العزف مو لك. بس شكرا». وشالت الكيس عن راسها، وبانت أذون قطة بنية مرقطة.",
+            "طار الكيس مع الهوا ولحقه سينمون. ولأول مرة ابتسمت أش من قلبها."
+          ]
+        },
+        {
+          "title": "المرايا",
+          "text": [
+            "أخذتها صديقتها لمرايا طويلة عشان تشوف وجهها. لمستها أش وتموجت، وطلع فيها ناس من عالم ثاني: واحد في غرفة ظلام ما يفتح إشعاراته، وبنت تحت بطانيتها ما ينور عليها إلا جوالها.",
+            "قالت صديقتها: «أحس بيعجبك المكان هناك أكثر»، ودفتها لداخل."
+          ]
+        },
+        {
+          "title": "العالم الجديد",
+          "text": [
+            "وصلت أش لشقة مليانة شمس الظهر، ولحقها سينمون. وفي الجهة الثانية تكسرت المرايا، وصديقتها واقفة قدامها تقول: «تستاهلين أحسن من كذا بكثير».",
+            "تركت أش القيثارة ومسكت الكيبورد والماوس. تغيرت الأداة، بس اللي يسعدها ما تغير."
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "title": "الرسمات",
+      "close": "سكر",
+      "next": "اللي بعدها",
+      "prev": "اللي قبلها"
+    },
+    "credits": {
+      "title": "الشكر"
+    },
+    "partners": {
+      "title": "الشراكات",
+      "text": "هذا إيميلي للتواصل.",
+      "missing": "ننتظر الإيميل",
+      "codes": "أكواد الخصم",
+      "noCodes": "أكواد الخصم تطلع هنا أول ما تنضاف",
+      "open": "رسالة من أش"
+    },
+    "home": {
+      "play": "ألعب وأصور",
+      "ask": [
+        "اسأل محترف",
+        "سلسلة أسأل فيها لاعبين Marvel Rivals كيف يلعبون شخصياتهم."
+      ],
+      "work": [
+        "تواصل معي",
+        "راسلني على الإيميل"
+      ],
+      "all": "كل الرسمات",
+      "end": "تابعوني"
+    },
+    "tagline": "صانعة محتوى، وأحب الألعاب"
+  },
+  "en": {
+    "name": "Ash",
+    "docTitle": "Ash",
+    "enterSound": "Enter with music",
+    "enterMute": "Enter without sound",
+    "nav": {
+      "home": "Home",
+      "links": "Links",
+      "about": "About",
+      "gallery": "Art",
+      "credits": "Credits",
+      "partners": "Partners"
+    },
+    "otherLang": "العربية",
+    "musicOn": "Play music",
+    "musicOff": "Stop music",
+    "intro": "Gaming content creator. I love the Marvel world, and I'm lost in the world of hero shooters.",
+    "introMore": "More about me",
+    "missing": "Link needed",
+    "copy": "Copy",
+    "copied": "Copied",
+    "about": {
+      "title": "About",
+      "body": [
+        "I'm Ash, and I make gaming content. I picked up Marvel Rivals just to try it, and now I can't put it down.",
+        "I love Marvel itself too, its world and its stories.",
+        "I love making people laugh. When they laugh, so do I."
+      ],
+      "facts": [
+        [
+          "Pronouns",
+          "She/Her"
+        ],
+        [
+          "Age",
+          "Top secret (adult)"
+        ],
+        [
+          "Height",
+          "5'2\" (157.5 cm)"
+        ],
+        [
+          "Birthday",
+          "November 13"
+        ],
+        [
+          "Languages",
+          "English and Arabic"
+        ],
+        [
+          "Debut",
+          "July 2025"
+        ],
+        [
+          "Fans",
+          "Ashlings"
+        ],
+        [
+          "Hashtag",
+          "#adhdash1"
+        ]
+      ],
+      "likesTitle": "Likes",
+      "likes": [
+        "Hero shooters",
+        "Organizing tournaments",
+        "Cats",
+        "Making new friends"
+      ],
+      "dislikesTitle": "Dislikes",
+      "dislikes": [
+        "Loneliness"
+      ],
+      "funTitle": "Things about me",
+      "fun": [
+        "Some people call me Marvelous Rivalrous Addictus Maximus.",
+        "I have a series called “Ask the professional”, where I ask other Marvel Rivals players how they play their characters.",
+        "I talk openly about having ADHD, so people with the same struggles feel a little less alone."
+      ],
+      "quotes": [
+        "Hi, I'm Ash, and I haven't touched grass since discovering Marvel Rivals.",
+        "Hi, I'm Ash, and it's been zero days since I last played Marvel Rivals.",
+        "Hi, I'm Ash, and I can quit Marvel Rivals whenever I want. I just don't want to."
+      ],
+      "quoteNext": "Another one",
+      "catName": "Cinamon",
+      "catText": "With me wherever I go. He walks between my feet while I play, with no idea of the chaos he causes."
+    },
+    "lore": {
+      "title": "The story",
+      "bag": "A paper bag with a smile drawn on it",
+      "cards": [
+        {
+          "title": "The paper bag",
+          "text": [
+            "In the village, children raced for the slates that fell from the roofs, and everyone smiled to the sound of a bard's harp.",
+            "In a house with its curtains closed, Ash listened alone. In her hands was a paper bag with a smile drawn on it. She wanted to be like them."
+          ]
+        },
+        {
+          "title": "The harp",
+          "text": [
+            "Years passed and the fighting reached the road. The bards stopped playing and the children were shut indoors.",
+            "Ash went out with the bag over her head and Cinamon at her feet, his bell jingling. She was no musician and her hands shook, but she refused to let anyone live the way she had. After a while a window opened, then another."
+          ]
+        },
+        {
+          "title": "Without the bag",
+          "text": [
+            "A young woman with white horse-like ears came out to her. “Honestly, you're still not cut out to be a musician. But, thank you.” Then she pulled the bag off, and there were Ash's ears, brown and spotted.",
+            "The bag blew away with Cinamon after it. For the first time, Ash really smiled."
+          ]
+        },
+        {
+          "title": "The mirror",
+          "text": [
+            "Her friend took her to a long mirror to see her own face. Ash touched it and it rippled, showing people from another world: a young man in a dark room, ignoring his notifications, and a girl under her blankets, lit only by her screen.",
+            "“I think you'll like it much better over there,” her friend said, and pushed her in."
+          ]
+        },
+        {
+          "title": "The new world",
+          "text": [
+            "Ash landed in an apartment full of midday sun, and Cinamon followed. On the other side the mirror cracked, and her friend stood in front of it saying, “You deserve so much better.”",
+            "Ash swapped the harp for a keyboard and mouse. What makes her happy never changed."
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "title": "Art",
+      "close": "Close",
+      "next": "Next",
+      "prev": "Previous"
+    },
+    "credits": {
+      "title": "Credits"
+    },
+    "partners": {
+      "title": "Partners",
+      "text": "This is my email.",
+      "missing": "Email needed",
+      "codes": "Discount codes",
+      "noCodes": "Discount codes appear here once added",
+      "open": "A letter from Ash"
+    },
+    "home": {
+      "play": "I play and I film",
+      "ask": [
+        "Ask the professional",
+        "A series where I ask Marvel Rivals players how they play their characters."
+      ],
+      "work": [
+        "Contact me",
+        "Email me"
+      ],
+      "all": "All the art",
+      "end": "Follow me"
+    },
+    "tagline": "Content creator, into games"
+  }
+}
