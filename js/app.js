@@ -1,5 +1,6 @@
 import { setMusic, isOn, onChange } from './music.js';
 import { air } from './air.js';
+import { countPage, countPress } from './count.js';
 import { calm, closeUp, crossfade, hold, openLetter, pullBack, push, refresh, setPage, toTop } from './motion.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -272,6 +273,7 @@ const actions = {
     push($('img', el), 'hop');
   },
   copy: async el => {
+    if (el.dataset.copy.includes('@')) countPress('mail-copy', 'نسخ الإيميل');
     try { await navigator.clipboard.writeText(el.dataset.copy); } catch { return; }
     const use = $('use', el);
     use.setAttribute('href', '#check');
@@ -293,7 +295,16 @@ addEventListener('pointerdown', e => {
   ring.addEventListener('animationend', () => ring.remove());
 });
 
+// Titles stay in Arabic so one page or link is one row in the counter.
+const seen = () => countPage(route(), texts.ar.nav[route()]);
+const pressed = url => {
+  const link = links.find(l => l.url === url) || (/^mailto:/.test(url) && links.find(l => l.icon === 'mail'));
+  if (link) countPress(link.icon, link.ar);
+};
+
 addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (a) pressed(a.getAttribute('href'));
   const el = e.target.closest('[data-do]');
   if (el) return actions[el.dataset.do](el);
   if (e.target === viewer || e.target.tagName === 'FIGURE' && viewer.open) return closeViewer();
@@ -303,6 +314,7 @@ addEventListener('click', e => {
 onChange(() => { const b = $('.sound'); if (b) b.outerHTML = soundButton(); });
 
 addEventListener('hashchange', async () => {
+  seen();
   if (viewer.open) viewer.close();
   await crossfade(() => { render(); toTop(); });
   $('#page').focus({ preventScroll: true });
@@ -338,6 +350,7 @@ async function enter(withSound) {
 
 render();
 toTop();
+seen();
 if (location.hash.length < 2 || route() === 'home') buildEntry();
 else entry.remove();
 addEventListener('load', refresh);
