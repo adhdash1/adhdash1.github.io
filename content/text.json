@@ -20,6 +20,7 @@
     "missing": "ننتظر الرابط",
     "copy": "انسخ",
     "copied": "انتسخ",
+    "code": "كود الخصم",
     "about": {
       "title": "عني",
       "body": [
@@ -177,6 +178,7 @@
     "missing": "Link needed",
     "copy": "Copy",
     "copied": "Copied",
+    "code": "Code",
     "about": {
       "title": "About",
       "body": [
