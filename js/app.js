@@ -38,6 +38,11 @@ const world = () => {
 };
 const title = text => `<h1 class="title">${esc(text)}</h1>`;
 const by = artist => `<small class="by">${name(artist)}</small>`;
+// A shop with Ash's discount code: the name opens the shop, the code copies.
+const deal = c => `<div class="deal">${c.url
+  ? `<a href="${esc(c.url)}" ${outside(c.url)}>${icon('shop')}<strong>${esc(c[lang] || c.brand)}</strong></a>`
+  : `<span>${icon('shop')}<strong>${esc(c[lang] || c.brand)}</strong></span>`}
+  <button type="button" data-do="copy" data-copy="${esc(c.code)}" aria-label="${esc(t.copy + ' ' + c.code)}"><small>${esc(t.code)}</small><bdi translate="no">${esc(c.code)}</bdi>${icon('copy')}</button></div>`;
 const circles = () => `<ul class="circles">${links.map(l => `<li><a href="${esc(l.url || '#links')}" ${outside(l.url)}><i>${icon(l.icon)}</i><span>${esc(l[lang])}</span></a></li>`).join('')}</ul>`;
 const moving = (file, still, alt) => `<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scene/${still}.webp"><img src="assets/scene/${file}.webp" alt="${esc(alt)}" width="500" height="604"></picture>`;
 const haze = '<div class="haze"></div>';
@@ -63,6 +68,7 @@ const pages = {
         <h1>${esc(t.name)}</h1>
         <p>${esc(t.intro)} <a href="#about">${esc(t.introMore)}</a></p>
         ${circles()}
+        ${partners.codes.filter(c => c.home).map(deal).join('')}
       </div>
       ${by('ukemiart')}
     </div></section>
@@ -139,7 +145,7 @@ const pages = {
 
   partners: () => {
     const p = t.partners;
-    const codes = partners.codes.map(c => `<li><button class="ticket" type="button" data-do="copy" data-copy="${esc(c.code)}"><strong>${esc(c[lang] || c.brand)}</strong><bdi>${esc(c.code)}</bdi>${icon('copy')}</button></li>`).join('');
+    const codes = partners.codes.map(c => `<li>${deal(c)}</li>`).join('');
     return `
     <section class="partners">${haze}
       ${title(p.title)}
@@ -274,6 +280,8 @@ const actions = {
   },
   copy: async el => {
     if (el.dataset.copy.includes('@')) countPress('mail-copy', 'نسخ الإيميل');
+    const shop = partners.codes.find(c => c.code === el.dataset.copy);
+    if (shop) countPress(shop.id + '-code', 'نسخ كود ' + shop.ar);
     try { await navigator.clipboard.writeText(el.dataset.copy); } catch { return; }
     const use = $('use', el);
     use.setAttribute('href', '#check');
@@ -299,7 +307,9 @@ addEventListener('pointerdown', e => {
 const seen = () => countPage(route(), texts.ar.nav[route()]);
 const pressed = url => {
   const link = links.find(l => l.url === url) || (/^mailto:/.test(url) && links.find(l => l.icon === 'mail'));
-  if (link) countPress(link.icon, link.ar);
+  if (link) return countPress(link.icon, link.ar);
+  const shop = partners.codes.find(c => c.url === url);
+  if (shop) countPress(shop.id, shop.ar);
 };
 
 addEventListener('click', e => {

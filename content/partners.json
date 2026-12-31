@@ -1,4 +1,6 @@
 {
   "email": "Adhdash11@gmail.com",
-  "codes": []
+  "codes": [
+    {"id": "boost-city", "ar": "متجر بوست سيتي", "en": "Boost City store", "code": "ash1", "url": "https://boost-city.com/", "home": true}
+  ]
 }
